@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reikama414.github.io/trace-lens/sitemap.xml
